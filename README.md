@@ -9,15 +9,15 @@ An autonomous inventory intelligence platform integrating ERPNext v15, data mini
 
 [Repository](https://github.com/projectinva2-hub/INVA) · [Architecture](#)
 
-### [YouTube RAG Agent](https://github.com/sihamaness22-design/youtube-rag-agent)
-An AI agent pipeline for retrieval-augmented generation over YouTube video content, built to query and synthesize structured answers from transcripts.
+### [TubeRAG (YouTube RAG Agent)](https://github.com/sihamaness22-design/youtube-rag-agent)
+A full-stack RAG application built with FastAPI, Groq, ChromaDB, and FastEmbed. Extracts and indexes time-stamped YouTube transcripts for grounded chat with clickable `[MM:SS]` citations.
 
-[Repository](https://github.com/sihamaness22-design/youtube-rag-agent)
+[Repository](https://github.com/sihamaness22-design/youtube-rag-agent) · [v1.0.0 release](https://github.com/sihamaness22-design/youtube-rag-agent/releases/tag/v1.0.0)
 
 ### [Dry Bean MLflow Experiments](https://github.com/sihamaness22-design/Dry-Bean-MLflow-Experiments)
 Tracks five RandomForestClassifier classification experiments with MLflow in Google Colab, achieving 0.9203 accuracy and weighted F1-score.
 
-[Repository](https://github.com/sihamaness22-design/Dry-Bean-MLflow-Experiments)
+[Repository](https://github.com/sihamaness22-design/Dry-Bean-MLflow-Experiments) · [v1.0.0 release](https://github.com/sihamaness22-design/Dry-Bean-MLflow-Experiments/releases/tag/v1.0.0)
 
 ## Research and data systems
 
@@ -37,3 +37,4 @@ Exploring bug reports, documentation fixes, and validation tests across AI, agen
 ## Current focus
 
 Building reliable, reproducible AI systems and autonomous workflows with clear evaluation metrics and clean interfaces.
+
