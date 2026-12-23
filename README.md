@@ -1,4 +1,4 @@
-# Siham Al-Damari
+# Seham Al-Damari
 
 I build AI systems that turn complex data and deep learning models into practical, automated applications. My work spans computer vision, medical imaging, multi-agent architectures, and data mining pipelines.
 
